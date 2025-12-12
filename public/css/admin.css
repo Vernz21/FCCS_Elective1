@@ -1,0 +1,752 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1c1c1c;
+}
+
+/* HEADER */
+.top-header {
+    background: #1c5d13; /* Green */
+    height: 90px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    color: white;
+}
+
+.top-header img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.top-header span {
+    font-size: 18px;
+    color: #F3B41B;
+    margin-left: 60px;
+}
+
+/* MAIN LAYOUT */
+.main-container {
+    display: flex;
+    height: calc(100vh - 80px);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 300px;
+    background: #e0e0e0;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar-btn {
+    display: block;
+    background: white;
+    text-align: center;
+    color: black;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.sidebar-btn:hover {
+    background: #dcdcdc;
+}
+
+/* CONTENT */
+.content-area {
+    flex: 1;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.center-logo {
+    width: 240px;
+    opacity: 0.95;
+}
+
+.content-area span {
+    font-size: 25px;
+    color: #F3B41B;
+    font-family: "Source Sans Pro", sans-serif;
+     margin-left: 0;
+     margin-top: 6px;
+
+}
+/* DROPDOWN MENU */
+
+.dropdown {
+    position: relative;
+    width: 100%;
+}
+
+/* Dropdown content hidden by default */
+.dropdown-content {
+    margin-top: 10px;
+    border-radius: 10px;
+    display: none;
+    flex-direction: column;
+    background: #f5f5f5;
+}
+.dropdown-content a {
+    padding: 12px;
+    text-decoration: none;
+    color: black;
+}
+.dropdown-content a:hover {
+    background: #dcdcdc;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: flex;
+}
+
+
+.sidebar-btn:hover {
+    background: #dcdcdc;
+}
+
+
+/*USER ACCOUNT TABLE*/
+/* MAIN CONTENT PANEL */
+.panel {
+    flex: 1;
+    background: #d0d0d0;
+    padding: 20px;
+    position: relative;
+}
+
+.panel-inner {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    height: calc(98vh - 140px);
+    display: flex;
+    flex-direction: column;
+}
+
+/* FILTER BAR */
+.filter-bar {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    /* You might want to give the container a max-width */
+    max-width: 800px;
+}
+
+.filter-bar select {
+    text-align: center;
+    width: 20%;
+    padding: 12px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(209, 208, 208); /* Takes up 25% of the .filter-bar width */
+    /* ... other select styles */
+    /* REMINDER: Use 'appearance: none' if you want to customize the arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.filter-bar input {
+    width: 70%; 
+    padding: 12px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(209, 208, 208);/* Takes up 70% of the .filter-bar width (leaving space for gap) */
+    /* ... other input styles */
+}
+
+/* GRID */
+/* CARD GRID */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    overflow-y: auto;          /* Enables vertical scrolling when content exceeds height */
+    padding-right: 15px;
+}
+
+/* ID CARD STYLE */
+.id-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 260px;
+}
+
+.id-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.id-card h3 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.id-card p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/*gpt css*/
+
+/* STUDENT CARD */
+.student-card {
+    background: #f5f5f5;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    height: 80px;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.photo {
+    width: 60px;
+    height: 60px;
+    background: #bbbbbb;
+    border-radius: 10px;
+}
+
+.info p {
+    margin: 2px 0;
+    font-size: 13px;
+}
+
+.name {
+    font-weight: bold;
+}
+
+.actions {
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+/* BUTTON ROW */
+.panel-buttons {
+    position: absolute;
+    bottom: 40px;
+    right: 60px;
+    display: flex;
+    gap: 10px;
+}
+
+.add-btn,
+.apply-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.add-btn {
+    background: #cccccc;
+    text-decoration: none ;
+    border: none ;
+    color: black ;
+}
+
+.apply-btn {
+    background: #1b5e20;
+    color: white;
+}
+
+/*Room Admin*/
+
+.floor-area {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+}
+.floor {
+    width: 300px;
+   /* adjust to your liking */
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.floor-btn {
+    display: block;
+    background: rgb(228, 228, 228);
+    height: 40px;
+    text-align: center;
+    color: black;
+    border: none;
+    padding: 10px;
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 10px;
+    text-decoration: none;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.floor-btn:hover {
+    background: #9b9a9a;
+}
+
+/* Container of the Add Account page */
+.add-account-container {
+    background: #d0d0d0;
+    flex: 1;
+    padding: 20px;
+    display: flex;
+}
+
+.add-account-inner {
+    background: #e6e6e6;
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    height: calc(98vh - 140px);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Form Layout */
+
+/* Form Container */
+.form-container {
+    background: #e2e2e2;
+    border-radius: 10px;
+    padding: 20px;
+    height: calc(100vh - 60px);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.input-group input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+}
+
+
+.photo-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+.file-input {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+/* Apply Button */
+.account-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.account-form label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.account-form input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #bbb;
+    background: white;
+    font-size: 15px;
+}
+
+/* ID PHOTO SECTION */
+.photo-section {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.photo-section label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.photo-box {
+    width: 160px;
+    height: 160px;
+    margin-bottom: 15px;
+    background: #ffffff;
+    border: 2px dashed #999;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.photo-box:hover {
+    background: #f0f0f0;
+}
+
+.photo-box .upload-icon {
+    font-size: 35px;
+    color: #666;
+}
+
+.photo-box p {
+    font-size: 14px;
+    color: #444;
+}
+
+.photo-box input {
+    opacity: 0;
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    cursor: pointer;
+}
+
+/* APPLY BUTTON */
+.apply-btn {
+    align-self: flex-end;
+    background: #1b5e20;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back-section .back-btn {
+    margin-top:10px;
+    padding: 12px 28px;
+    background: #6b6b6b ;
+    color: white ;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none ;
+    border: none ;
+    display: inline-block;
+}
+
+.apply-btn:hover {
+    background: #174e19;
+}
+
+.selection-content {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.submit-btn{
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: #1b5e20;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit-content {
+    align-items: end;
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+.role-option {
+    background: white;
+    margin-top: 9px;
+    padding: 12px 15px;
+    height: 15px; 
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    font-size: 16px;
+    user-select: none;
+}
+
+.role-option:hover {
+    background: #e6e6e6;
+}
+
+.role-option input {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* ROOM ADMIN – MAIN CONTENT */
+/* Make only the schedule scrollable */
+/* Schedule scrollable wrapper */
+/* ... [Keep all your existing CSS above the ROOM ADMIN section] ... */
+
+/* ROOM ADMIN – MAIN CONTENT */
+
+/* Make only the schedule scrollable */
+.schedule-wrapper {
+    /* Updated height calculation to provide more vertical space */
+    border-radius: 15px;
+    max-height: calc(100vh - 220px); 
+    overflow-y: auto; 
+    overflow-x: hidden; /* Prevent horizontal scroll on the wrapper itself */
+    width: 100%;
+    margin-bottom: 20px; /* Space above the new footer */
+    /* Remove max-width/fit-content to use full width */
+}
+
+/* Room container */
+.room-container {
+    flex: 1; /* Make it take up the remaining space */
+    background: rgb(240, 240, 240); /* Lightened background for better contrast */
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    /* Removed position: relative as it's not needed for the new button layout */
+    align-items: flex-start; /* Align content to the left */
+}
+ 
+.room-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Schedule Grid Wrapper */
+.schedule-grid {
+    display: grid;
+    /* Time column is fixed width, days are equal width and take up remaining space */
+    grid-template-columns: 80px repeat(6, 1fr);
+    /* Make all rows the same minimum height (40px) for better vertical alignment */
+    grid-auto-rows: minmax(40px, auto); 
+    width: 100%;
+    border-top: 1px solid #ccc; /* Add top border to the whole grid */
+    border-left: 1px solid #ccc; /* Add left border to the whole grid */
+    background: white;
+}
+
+/* Day Header */
+.day-header {
+    background: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+    border-right: 1px solid #ccc; /* Right border for separation */
+    border-bottom: 1px solid #ccc; /* Bottom border for header separation */
+    font-size: 14px; /* Slightly smaller for better fit */
+}
+
+/* Time Column */
+.time-slot {
+    /* Use the same height as grid rows for alignment */
+    height: 40px; 
+    display: flex; /* Use flexbox to center content */
+    align-items: center; /* Vertically center time label */
+    justify-content: flex-end; /* Align time label to the right */
+    padding-right: 10px; /* Padding for separation */
+    font-size: 11px; /* Smaller font for better fit */
+    color: #333;
+    border-bottom: 1px solid #ccc; /* Bottom border for time slot separation */
+}
+
+/* The top-left cell where time and day headers meet */
+.schedule-grid > .time-slot:first-child {
+    border-bottom: 1px solid #ccc; /* Match other cells */
+    border-top: none;
+    border-right: 1px solid #ccc;
+    background: #f0f0f0; /* Slight background for the corner */
+}
+
+/* Each cell (default empty) */
+.schedule-cell {
+    /* Use the same height as grid rows for alignment */
+    height: 40px; 
+    border-right: 1px solid #ccc; /* Right border for separation */
+    border-bottom: 1px solid #ccc; /* Bottom border for row separation */
+    position: relative;
+    /* Remove min-height: 60px; which was causing misalignment */
+}
+
+/* Fix for the last column's right border */
+.schedule-cell:nth-child(6n + 1), 
+.day-header:last-of-type {
+    border-right: 1px solid #ccc; /* Ensure the last column has a right border */
+}
+
+/* Remove borders on the very last row/column where not needed */
+.schedule-grid > :last-child,
+.schedule-grid > :nth-last-child(2),
+.schedule-grid > :nth-last-child(3),
+.schedule-grid > :nth-last-child(4),
+.schedule-grid > :nth-last-child(5),
+.schedule-grid > :nth-last-child(6),
+.schedule-grid > :nth-last-child(7) {
+    /* Remove bottom border from the last row's cells for a clean edge */
+    border-bottom: none; 
+}
+
+
+/* AVAILABLE (white block) */
+.available-block {
+    background: white;
+    border: 1px dashed #999;
+    border-radius: 5px;
+    /* Adjusted padding and font size for better fit in the smaller cell */
+    font-size: 10px; 
+    text-align: center;
+    padding: 2px;
+    position: absolute;
+    left: 3px;
+    right: 3px;
+    top: 3px;
+    bottom: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* --- NEW BUTTON FOOTER LAYOUT --- */
+.button-footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Space out the back button from the edit/apply buttons */
+    align-items: center;
+    padding: 10px 0;
+    margin-top: auto; /* Push the footer to the bottom of the room-container */
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    padding: 10px 20px;
+    background: #676967; /* Changed back button color to match edit */
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+    padding: 10px 20px;
+    background: #676967;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+/* APPLY BUTTON */
+.apply-btn {
+    padding: 10px 20px;
+    background: #1b5e20;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+}
+
+/* Cleanup: Remove old, unused absolute positioning classes for buttons */
+.rooms-back, .edit-container, .apply-container .apply-btn, .edit-btn, .apply-container .apply-btn {
+    position: static; /* Reset these if they are still present */
+    transform: none;
+    bottom: auto;
+    left: auto;
+    right: auto;
+}
+/* ... [Keep all your existing CSS below this] ... */
+
+.room-container {
+    width: 100%;
+    padding: 20px 30px;
+    background: white;
+    position: relative;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+.room-title {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Row Layout */
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+/* Grey Field Boxes */
+.field-box {
+    background: #d9d9d9;
+    padding: 12px 15px;
+    width: 250px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.field-box.small {
+    width: 150px;
+}
+
